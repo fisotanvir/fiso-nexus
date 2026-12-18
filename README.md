@@ -6,6 +6,7 @@ Fiso NEXUS is a PC (Windows) software where users can find PC games, Android gam
 
 - [About](#about)
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Download](#download)
 - [Updates](#updates)
 - [Feedback / Issues](#feedback--issues)
@@ -15,12 +16,38 @@ Fiso NEXUS is a PC (Windows) software where users can find PC games, Android gam
 
 Fiso NEXUS brings games from different platforms together in one Windows app, making it easier to discover and keep track of games for PC, Android and console.
 
+DhakaFlix and Circle FTP sources are included in the app.
+
+**Games only — no movies or other content.**
+
 ## Features
 
 - Find PC games from within a Windows app
 - Discover Android games
 - Explore console games
 - Browse games for different platforms in one place
+
+## Screenshots
+
+### Home
+
+![Home](screenshots/image-5fc9ea8f.png)
+
+### All Games
+
+![All Games](screenshots/image-995d6081.png)
+
+### Console
+
+![Console](screenshots/image-26f176f0.png)
+
+### Android
+
+![Android](screenshots/image-a5b55719.png)
+
+### About
+
+![About](screenshots/image.jpg)
 
 ## Download
 
@@ -32,7 +59,7 @@ New versions, improvements and release notes will be shared in this repository. 
 
 ## Feedback / Issues
 
-I'm not a professional developer — this app was built with vibe coding and a lot of trial and error. If you find any issue, please message me and let me know. Share your ideas too — I'll do my best to fix problems and build new features from your suggestions.
+I'm not a professional developer — this app was built with vibe coding and a lot of trial and error.
 
 You can also report a problem or suggest an idea by opening an issue: [Issues](https://github.com/fisotanvir/fiso-nexus/issues)
 
